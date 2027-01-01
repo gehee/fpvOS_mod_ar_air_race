@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "id": "air-race",
+  "kind": "ar-game",
+  "name": "AIR RACE",
+  "releases": [
+    {
+      "version": "2.0.0",
+      "tag": "v2.0.0",
+      "commit": "eedf3b08d0b3a907f2e41a5fd5dc82843c08a3ca",
+      "zip": "v2.0.0/fpvos-mod.zip",
+      "sha256": "97b4c7bb87acb8d4318140666885b8801b5d01be2024e8cd4349f11b1a3d0f48",
+      "size": 402099,
+      "api": "2.0",
+      "engine": "luau",
+      "devices": [
+        "soc:rk3568"
+      ],
+      "socs": [
+        "rk3568"
+      ],
+      "date": "2027-01-01"
+    }
+  ]
+}
